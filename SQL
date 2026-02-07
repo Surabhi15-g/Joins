@@ -1,0 +1,23 @@
+-- 1. INNER JOIN (only matching records)
+SELECT 'INNER JOIN' AS join_type, s.name, m.marks
+FROM students s
+INNER JOIN marks m
+ON s.student_id = m.student_id;
+
+-- 2. LEFT JOIN (all students)
+SELECT 'LEFT JOIN' AS join_type, s.name, m.marks
+FROM students s
+LEFT JOIN marks m
+ON s.student_id = m.student_id;
+
+-- 3. RIGHT JOIN (all marks)
+SELECT 'RIGHT JOIN' AS join_type, s.name, m.marks
+FROM students s
+RIGHT JOIN marks m
+ON s.student_id = m.student_id;
+
+-- 4. FULL JOIN (everything)
+SELECT 'FULL JOIN' AS join_type, s.name, m.marks
+FROM students s
+FULL OUTER JOIN marks m
+ON s.student_id = m.student_id;
